@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Dotnet Projects", "Dotnet Projects", "{289D1EA1-F276-88E1-02ED-6AABB99C5DBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManagerApp", "Dotnet Projects\TaskManagerApp\TaskManagerApp.csproj", "{E08FB614-1AEF-9D2B-7E14-6C0B71C1EC97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E08FB614-1AEF-9D2B-7E14-6C0B71C1EC97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E08FB614-1AEF-9D2B-7E14-6C0B71C1EC97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E08FB614-1AEF-9D2B-7E14-6C0B71C1EC97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E08FB614-1AEF-9D2B-7E14-6C0B71C1EC97}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E08FB614-1AEF-9D2B-7E14-6C0B71C1EC97} = {289D1EA1-F276-88E1-02ED-6AABB99C5DBF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D08BCF8D-A0AB-4077-AA22-74F16E0786C9}
+	EndGlobalSection
+EndGlobal

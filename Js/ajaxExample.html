@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Fetching data from a public api</h1>
+    <ul id="users-info"></ul>
+    <button onclick="getData()">Show data</button>
+
+    <script>
+      async function getData() {
+        const list = document.getElementById("users-info");
+        list.innerHTML = ""; // This will clear this element's old data first
+
+        const req = await fetch("https://dummyjson.com/products");
+        const res = await req.json();
+
+        // validating api response using ? ternary operator, forEach will only work if res.products exist
+
+        // We could also use try-catch blocks for the same thing
+
+        res.products?.forEach((element) => {
+          const li = document.createElement("li");
+          li.textContent = element.title;
+          list.appendChild(li);
+        });
+      }
+    </script>
+  </body>
+</html>

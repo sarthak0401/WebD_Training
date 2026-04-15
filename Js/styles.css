@@ -1,0 +1,140 @@
+body {
+  background: #20002c; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #cbb4d4,
+    #20002c
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #cbb4d4,
+    #20002c
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+table,
+tr,
+td {
+  padding: 15px;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+}
+
+tr {
+  border-bottom: 0.1px solid rgba(0, 0, 0, 0.865);
+}
+
+table {
+  margin-top: 100px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0.1px 0.1px 20px rgba(0, 0, 0, 0.865);
+}
+.outerDiv {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.mainDiv {
+  display: inline-block;
+  padding: 50px;
+  box-shadow: 0.1px 0.1px 20px rgba(0, 0, 0, 0.865);
+  border-radius: 10px;
+  background-color: white;
+}
+
+.btn-grad {
+  background-image: linear-gradient(
+    to right,
+    #314755 0%,
+    #26a0da 51%,
+    #314755 100%
+  );
+}
+
+.btn-grad {
+  margin: 10px;
+  padding: 12px 40px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+  margin: auto;
+}
+
+.btn-grad:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ------- */
+
+.btn-grad-del {
+  background-image: linear-gradient(
+    to right,
+    #eb3349 0%,
+    #f45c43 51%,
+    #eb3349 100%
+  );
+}
+
+.btn-grad-del {
+  margin: 10px;
+  padding: 10px 30px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+.btn-grad-del:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ---- */
+.btn-grad-edit {
+  background-image: linear-gradient(
+    to right,
+    #00d2ff 0%,
+    #3a7bd5 51%,
+    #00d2ff 100%
+  );
+}
+
+.btn-grad-edit {
+  margin: 10px;
+  padding: 10px 30px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+.btn-grad-edit:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
